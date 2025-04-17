@@ -13,3 +13,5 @@ Non-Functional Requirements
 • NFR02: The system shall respond to user queries within 2 seconds.
 • NFR03: The system shall support up to 100 concurrent users.
 • NFR04 (optional): The system interface should be mobile-friendly
+![library system case drawio](https://github.com/user-attachments/assets/eec32a97-bf5b-4eb2-bd2b-edffecce10d0)
+![library system case drawio](https://github.com/user-attachments/assets/daf32ba2-60cf-4ba3-af45-9d2fef43a100)
